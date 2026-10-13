@@ -5,10 +5,9 @@ Jeu d'auto-battler en 2D pour 1 à 4 joueurs. Chaque joueur programme ses pièce
 
 ## Lancer le jeu (joueurs)
 
-1. Télécharge le **zip du jeu** (dossier build.zip).
-2. Dézippe **tout le dossier**.
-3. Lance `Syntax Gambit.exe`.
-4. Si Windows demande d'autoriser le jeu sur le réseau, accepte.
+1. Télécharge le dossier build.
+2. Lance `Syntax Gambit.exe`.
+3. Si Windows demande d'autoriser le jeu sur le réseau, accepte.
 
 ## Jouer
 
